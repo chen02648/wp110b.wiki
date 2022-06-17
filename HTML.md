@@ -1,5 +1,5 @@
-#html
-##html简介
+# html
+## html简介
 
 html，即HyperText Markup Language，中文称**超文本标记语言**，是一种用于创建网页的标准标记语言。
 html可以用来来建立自己的web站点。运行在浏览器上，由浏览器来解析。
