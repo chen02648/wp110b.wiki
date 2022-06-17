@@ -5,3 +5,7 @@ JavaScript（通常縮寫為JS）是一種進階的、直譯的程式語言。Ja
 
 ## JavaScript用法
 使用<script>标签在HTML页面中插入JavaScript，代码位于<script>和</script>之间，可被放置在HTML页面的<body>和<head>部分中。
+
+
+资料参考：https://www.runoob.com/js/js-tutorial.html
+https://zh.wikipedia.org/zh-tw/JavaScript
